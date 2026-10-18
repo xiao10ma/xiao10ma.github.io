@@ -51,7 +51,7 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 
 **Zipei Ma**, Xiaofei Wei, Junzhe Jiang, Shunlin Lu, Li Zhang
 
-[**arXiv**](https://arxiv.org/abs/2609.05266) [**Code**](https://github.com/LogosRoboticsGroup/TacPAC)
+[**arXiv**](https://arxiv.org/abs/2609.05266) [**Project**](https://logosroboticsgroup.github.io/TacPAC/) [**Code**](https://github.com/LogosRoboticsGroup/TacPAC)
 
 - TL;DR: We introduce TacPAC, which uses cached tactile predictions to interpret incoming touch and correct unexecuted actions in real time, improving average success from 22% to 64% across five contact-rich real-robot tasks.
 
