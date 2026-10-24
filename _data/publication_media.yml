@@ -1,0 +1,59 @@
+fdm:
+  poster: images/previews/fdm.jpg
+  video: images/previews/fdm.mp4
+  pipeline: images/pipeline/fdm.png
+  alt: "Forward Dynamics Models: real-world robot demonstration; open the paper"
+
+tacpac:
+  poster: images/previews/tacpac.jpg
+  video: images/previews/tacpac.mp4
+  pipeline: images/pipeline/tacpac.png
+  alt: "TacPAC: charger-plug insertion demonstration; open the paper"
+
+n0-twam:
+  poster: images/previews/n0-twam.jpg
+  video: images/previews/n0-twam.mp4
+  pipeline: images/pipeline/n0-twam.png
+  alt: "N0-TWAM: project demonstration; open the report"
+
+n0-foundation:
+  poster: images/previews/n0-foundation.jpg
+  video: images/previews/n0-foundation.mp4
+  pipeline: images/pipeline/n0-foundation.png
+  alt: "N0-Foundation: project demonstration; open the report"
+
+driveweaver:
+  poster: images/previews/driveweaver.jpg
+  video: images/previews/driveweaver.mp4
+  pipeline: images/pipeline/driveweaver.png
+  alt: "DriveWeaver: controllable vehicle insertion demonstration; open the paper"
+
+metis:
+  poster: images/pipeline/metis.png
+  alt: "Metis: animated pipeline highlighting input encoders, masked asymmetric attention, and expert outputs; open the paper"
+  viewbox: "0 0 2000 979"
+  stages:
+    - boxes: [[12, 277, 204, 105], [13, 594, 208, 106], [364, 582, 394, 63], [928, 582, 395, 64]]
+      paths: ["M 110 213 V 264", "M 114 581 V 535", "M 413 568 V 515", "M 1131 569 V 515"]
+    - boxes: [[317, 292, 1047, 82]]
+      paths: []
+    - boxes: [[320, 201, 480, 70], [884, 201, 492, 70], [429, 2, 276, 48], [996, 2, 275, 48]]
+      paths: ["M 566 106 V 58", "M 1131 106 V 58"]
+
+mola:
+  poster: images/previews/mola.jpg
+  video: images/previews/mola.mp4
+  pipeline: images/pipeline/MoLA.png
+  alt: "MoLA: real-world robot demonstration; open the paper"
+
+prophrl:
+  poster: images/previews/prophrl.jpg
+  video: images/previews/prophrl.mp4
+  pipeline: images/pipeline/prophrl.png
+  alt: "ProphRL: learned PlaceBowl policy demonstration; open the paper"
+
+beziergs:
+  poster: images/previews/beziergs.jpg
+  video: images/previews/beziergs.mp4
+  pipeline: images/pipeline/beziergs.png
+  alt: "BezierGS: dynamic scene reconstruction and separation demonstration; open the paper"

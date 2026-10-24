@@ -30,7 +30,8 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href='https://arxiv.org/pdf/2610.13117'><img src='images/pipeline/fdm.png' alt="FDM pipeline: future prediction supervises action features during training, while inference skips future generation" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='fdm' badge='arXiv 2026' link='https://arxiv.org/abs/2610.13117' %}
 <div class='paper-box-text' markdown="1">
 
 [Forward Dynamics Models](https://arxiv.org/abs/2610.13117)
@@ -44,7 +45,8 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href='https://arxiv.org/pdf/2609.05266'><img src='images/pipeline/tacpac.png' alt="TacPAC pipeline" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='tacpac' badge='arXiv 2026' link='https://arxiv.org/abs/2609.05266' %}
 <div class='paper-box-text' markdown="1">
 
 [TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2609.05266)
@@ -58,7 +60,8 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report 2026</div><a href='https://arxiv.org/pdf/2607.23783'><img src='images/pipeline/n0-twam.png' alt="N0-TWAM teaser" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='n0-twam' badge='Tech Report 2026' link='https://arxiv.org/abs/2607.23783' %}
 <div class='paper-box-text' markdown="1">
 
 [$\mathcal{N}_0$-TWAM: Scaling Tactile-Native World Action Model for Contact-Rich Manipulation](https://arxiv.org/abs/2607.23783v1)
@@ -72,7 +75,8 @@ NeoteAI Team & Fudan TEAI Team
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report 2026</div><a href='https://research.neoteai.com/assets/n0-foundation-report.pdf'><img src='images/pipeline/n0-foundation.png' alt="N0-Foundation teaser" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='n0-foundation' badge='Tech Report 2026' link='https://arxiv.org/abs/2608.29601' %}
 <div class='paper-box-text' markdown="1">
 
 [$\mathcal{N}_0$-Foundation: Towards the Age of Tactile Intelligence](https://research.neoteai.com/assets/n0-foundation-report.pdf)
@@ -86,7 +90,8 @@ NeoteAI Team & Fudan TEAI Team
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><a href='https://arxiv.org/pdf/2606.31918'><img src='images/pipeline/driveweaver.png' alt="DriveWeaver pipeline" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='driveweaver' badge='ECCV 2026' link='https://arxiv.org/abs/2606.31918' %}
 <div class='paper-box-text' markdown="1">
 
 [DriveWeaver: Point-Conditioned Video Inpainting for Controllable Vehicle Insertion in Autonomous Driving Simulation](https://arxiv.org/pdf/2606.31918)
@@ -100,7 +105,8 @@ Junzhe Jiang, **Zipei Ma**, Zijie Pan, Li Zhang†
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href='https://arxiv.org/pdf/2606.15869'><img src='images/pipeline/metis.png' alt="Metis framework" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='metis' badge='arXiv 2026' link='https://arxiv.org/abs/2606.15869' %}
 <div class='paper-box-text' markdown="1">
 
 [Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation](https://arxiv.org/abs/2606.15869)
@@ -114,7 +120,8 @@ Jingyu Li\*, Zhe Liu\*, Dongnan Hu, Junjie Wu, **Zipei Ma**, Wenxiao Wu, Chao Ha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><a href='https://arxiv.org/pdf/2605.12167'><img src='images/pipeline/MoLA.png' alt="MoLA pipeline" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='mola' badge='ICML 2026' link='https://arxiv.org/abs/2605.12167' %}
 <div class='paper-box-text' markdown="1">
 
 [From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation](https://arxiv.org/pdf/2605.12167)
@@ -128,7 +135,8 @@ Yajie Li\*, Bozhou Zhang\*, Chun Gu, **Zipei Ma**, Jiahui Zhang, Jiankang Deng, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2025</div><a href='https://arxiv.org/pdf/2511.20633'><img src='images/pipeline/prophrl.png' alt="ProphRL thumbnail" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='prophrl' badge='arXiv 2025' link='https://arxiv.org/abs/2511.20633' %}
 <div class='paper-box-text' markdown="1">
 
 [Reinforcing Action Policies by Prophesying](https://arxiv.org/pdf/2511.20633)
@@ -142,7 +150,8 @@ Jiahui Zhang\*, Ze Huang\*, Chun Gu, **Zipei Ma**, Li Zhang†
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><a href='https://arxiv.org/pdf/2506.22099'><img src='images/pipeline/beziergs.png' alt="BézierGS pipeline" width="100%"></a></div></div>
+<div class='paper-box'>
+{% include publication-media.html id='beziergs' badge='ICCV 2025' link='https://arxiv.org/abs/2506.22099' %}
 <div class='paper-box-text' markdown="1">
 
 [BézierGS: Dynamic Urban Scene Reconstruction with Bézier Curve Gaussian Splatting](https://arxiv.org/pdf/2506.22099)

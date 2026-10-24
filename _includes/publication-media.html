@@ -1,0 +1,26 @@
+{% assign media = site.data.publication_media[include.id] %}
+<div class="paper-box-image">
+  <div class="publication-media{% if media.video %} publication-media--video{% endif %}" data-publication-media>
+    <div class="badge">{{ include.badge }}</div>
+    <a href="{{ include.link }}" aria-label="{{ media.alt | escape }}">
+      <img class="publication-media-poster" src="{{ media.poster | relative_url }}" alt="{{ media.alt | escape }}" loading="lazy" width="100%">
+      {% if media.video %}
+      <video class="publication-media-video" data-src="{{ media.video | relative_url }}" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video>
+      <img class="publication-media-pipeline" src="{{ media.pipeline | relative_url }}" alt="" loading="lazy" aria-hidden="true">
+      {% elsif media.stages %}
+      <svg class="publication-media-flow" viewBox="{{ media.viewbox }}" aria-hidden="true" focusable="false">
+        {% for stage in media.stages %}
+        <g class="pipeline-stage" style="--stage-delay: {{ forloop.index0 | times: 2 }}s">
+          {% for box in stage.boxes %}
+          <rect x="{{ box[0] }}" y="{{ box[1] }}" width="{{ box[2] }}" height="{{ box[3] }}" rx="12" />
+          {% endfor %}
+          {% for path in stage.paths %}
+          <path d="{{ path }}" pathLength="100" />
+          {% endfor %}
+        </g>
+        {% endfor %}
+      </svg>
+      {% endif %}
+    </a>
+  </div>
+</div>
