@@ -22,6 +22,7 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉🎉 TacPAC and ProphRL have been accepted by AAAI 2027.
 - *2026.10*: &nbsp;🎉🎉 Forward Dynamics Models (FDM) is now available on [arXiv](https://arxiv.org/abs/2610.13117), with [code](https://github.com/LogosRoboticsGroup/FDM) and a [project page](https://logosroboticsgroup.github.io/FDM/).
 - *2026.09*: &nbsp;🎉🎉 TacPAC is now available on [arXiv](https://arxiv.org/abs/2609.05266).
 - *2026.07*: &nbsp;🎉🎉 DriveWeaver has been accepted by ECCV 2026.
@@ -46,7 +47,7 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 </div>
 
 <div class='paper-box'>
-{% include publication-media.html id='tacpac' badge='arXiv 2026' link='https://arxiv.org/abs/2609.05266' %}
+{% include publication-media.html id='tacpac' badge='AAAI 2027' link='https://arxiv.org/abs/2609.05266' %}
 <div class='paper-box-text' markdown="1">
 
 [TacPAC: Tactile Prediction and Real-Time Action Correction in World-Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2609.05266)
@@ -136,7 +137,7 @@ Yajie Li\*, Bozhou Zhang\*, Chun Gu, **Zipei Ma**, Jiahui Zhang, Jiankang Deng, 
 </div>
 
 <div class='paper-box'>
-{% include publication-media.html id='prophrl' badge='arXiv 2025' link='https://arxiv.org/abs/2511.20633' %}
+{% include publication-media.html id='prophrl' badge='AAAI 2027' link='https://arxiv.org/abs/2511.20633' %}
 <div class='paper-box-text' markdown="1">
 
 [Reinforcing Action Policies by Prophesying](https://arxiv.org/pdf/2511.20633)
