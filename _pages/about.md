@@ -22,11 +22,13 @@ I work closely with my senior labmates [Junzhe Jiang](https://selfspin.github.io
 
 # 🔥 News
 
-- *2026.12*: &nbsp;🎉🎉 TacPAC and ProphRL have been accepted by AAAI 2027.
+- *2026.12*: &nbsp;🎉🎉 Metis has been accepted by ICLR 2027. Congrats to Jingyu!
+- *2026.12*: &nbsp;🎉🎉 TacPAC and ProphRL have been accepted by AAAI 2027. Congrats to Jiahui on ProphRL!
 - *2026.10*: &nbsp;🎉🎉 Forward Dynamics Models (FDM) is now available on [arXiv](https://arxiv.org/abs/2610.13117), with [code](https://github.com/LogosRoboticsGroup/FDM) and a [project page](https://logosroboticsgroup.github.io/FDM/).
 - *2026.09*: &nbsp;🎉🎉 TacPAC is now available on [arXiv](https://arxiv.org/abs/2609.05266).
-- *2026.07*: &nbsp;🎉🎉 DriveWeaver has been accepted by ECCV 2026.
-- *2026.05*: &nbsp;🎉🎉 MoLA has been accepted by ICML 2026.
+- *2026.07*: &nbsp;🎉🎉 $\mathcal{N}_0$-Foundation and $\mathcal{N}_0$-TWAM are released, with a [project page](https://research.neoteai.com/).
+- *2026.07*: &nbsp;🎉🎉 DriveWeaver has been accepted by ECCV 2026. Congrats to Junzhe!
+- *2026.05*: &nbsp;🎉🎉 MoLA has been accepted by ICML 2026. Congrats to Yajie!
 - *2025.06*: &nbsp;🎉🎉 BézierGS has been accepted by ICCV 2025.
 
 # 📝 Publications
@@ -107,7 +109,7 @@ Junzhe Jiang, **Zipei Ma**, Zijie Pan, Li Zhang†
 </div>
 
 <div class='paper-box'>
-{% include publication-media.html id='metis' badge='arXiv 2026' link='https://arxiv.org/abs/2606.15869' %}
+{% include publication-media.html id='metis' badge='ICLR 2027' link='https://arxiv.org/abs/2606.15869' %}
 <div class='paper-box-text' markdown="1">
 
 [Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation](https://arxiv.org/abs/2606.15869)
